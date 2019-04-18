@@ -16,3 +16,4 @@
     * Click on the link to view the info on a browser.
 
 ### Users and the skills they have touched
+This view lists out users and, for each user, the skills they have touched.
