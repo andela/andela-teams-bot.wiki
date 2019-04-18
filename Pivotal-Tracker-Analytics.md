@@ -18,6 +18,8 @@
 ### Users and the skills they have touched
 This view lists out users and, for each user, the skills they have touched.
 
+![image](https://user-images.githubusercontent.com/6097630/56358006-3a90b080-61d5-11e9-92d6-b2f450dbc717.png)
+
 ### Skills and the users who touched them
 This view lists out skills and, for each skill, the users who touched them.
 
