@@ -24,22 +24,5 @@ Sims Teams Slack integration allows us to perform certain team-oriented operatio
 * To leave a repo/project click the `Leave repo/project` action item on the URL of that repo/project.
 * To avoid abuse of this feature, only repos/projects created using this app can be joined or left this way.
 
-### Record Feedback, Anytime
-You no longer have to wait until the time to rate fellows on LMS or Pulse to record feedback. You can do this anytime. (This feature is available only to Learning Facilitators.)
-* You can mark any message on Slack as feedback irrespective of the user who posted the message and irrespective of the channel (public channel, private channel, DM, multi-DM,...) in which the message was posted.
-* Having identified the message you want to save as feedback, find and click the `Mark as feedback...` action item on that message.
-    * ![image](https://user-images.githubusercontent.com/6097630/52911992-98734b80-32ab-11e9-9ad8-f6cd17888b5f.png)
-    * If this action item isn't visible, you'll have to search for it in __More message actions...___
-    * ![image](https://user-images.githubusercontent.com/6097630/52912029-0ddf1c00-32ac-11e9-8bd9-84b0c7729fc7.png)
-* A dialog will show up, giving you the opportunity to supply relevant info.
-    * ![image](https://user-images.githubusercontent.com/6097630/52912161-eab56c00-32ad-11e9-86ba-b4d28917048e.png)
-* Note that the skills with a subscript `b` suffixed to their names are skills that apply to _D0B_ only.
-    * ![image](https://user-images.githubusercontent.com/6097630/52912189-4d0e6c80-32ae-11e9-9fd6-bc0ecaf6051f.png)
-* Feedback can be given on a job well-done or an area of improvement.
-    * ![image](https://user-images.githubusercontent.com/6097630/52912205-8cd55400-32ae-11e9-9e08-186aa4b72865.png)
-* After you submit the dialog you get a confirmation that the feedback has been recorded. This confirmation will be sent either as an [_ephemeral_ message](https://api.slack.com/methods/chat.postEphemeral) (as shown below) or a direct message from the __Andela Teams__ bot.
-    * ![image](https://user-images.githubusercontent.com/6097630/52912240-e178cf00-32ae-11e9-8eed-663580c274f7.png)
-* The users being targeted by the recorded feedback are also informed of the feedback via direct messages from the `Andela Teams` bot.
-
-### Feedback Analytics
-_Coming soon!_
+### Analytics
+See Pivotal Tracker Analytics.
