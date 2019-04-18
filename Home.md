@@ -25,4 +25,4 @@ Sims Teams Slack integration allows us to perform certain team-oriented operatio
 * To avoid abuse of this feature, only repos/projects created using this app can be joined or left this way.
 
 ### Analytics
-See Pivotal Tracker Analytics.
+See [Pivotal Tracker Analytics](Pivotal-Tracker-Analytics).
