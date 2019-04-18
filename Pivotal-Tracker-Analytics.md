@@ -1,0 +1,1 @@
+`Sims Team` allows us to draw a few insights from Pivotal Tracker.
