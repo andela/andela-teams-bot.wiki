@@ -17,3 +17,6 @@
 
 ### Users and the skills they have touched
 This view lists out users and, for each user, the skills they have touched.
+
+### Skills and the users who touched them
+This view lists out skills and, for each skill, the users who touched them.
