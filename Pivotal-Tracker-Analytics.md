@@ -35,4 +35,8 @@ This view groups the stories into different [Kanban](https://www.atlassian.com/a
 ![image](https://user-images.githubusercontent.com/6097630/56357267-2946a480-61d3-11e9-9986-c2cd95b07cd1.png)
 
 ### Users' collaborations
-This view groups the stories into different [Kanban](https://www.atlassian.com/agile/kanban) views, according to the current states of the stories.
+This view shows how users are collaborating with one another.
+
+(The view shown below is an ad hoc view; the actual view is still being worked on)
+
+![image](https://user-images.githubusercontent.com/6097630/56357546-f18c2c80-61d3-11e9-8f5c-0467c2b84aa9.png)
