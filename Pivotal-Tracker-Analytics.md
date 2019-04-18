@@ -23,3 +23,6 @@ This view lists out skills and, for each skill, the users who touched them.
 
 ### Users and the stories they have touched
 This view lists out users and, for each user, the stories they have touched.
+
+### Stories and the users who touched them
+This view lists out stories and, for each story, the users who touched them.
