@@ -26,3 +26,10 @@ This view lists out users and, for each user, the stories they have touched.
 
 ### Stories and the users who touched them
 This view lists out stories and, for each story, the users who touched them.
+
+### Kanban view
+This view groups the stories into different [Kanban](https://www.atlassian.com/agile/kanban) views, according to the current states of the stories.
+
+(The view shown below is an ad hoc view; the actual view is still being worked on)
+
+![image](https://user-images.githubusercontent.com/6097630/56357267-2946a480-61d3-11e9-9986-c2cd95b07cd1.png)
