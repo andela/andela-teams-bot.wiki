@@ -6,3 +6,13 @@
     * ![image](https://user-images.githubusercontent.com/6097630/52911347-dae45a80-32a2-11e9-9158-ef13acef8873.png)
 * Click the `Pivotal Tracker...` button
     * ![image](https://user-images.githubusercontent.com/6097630/56354813-9dca1500-61cc-11e9-968b-76e3150a8f3e.png)
+* This brings up a __PT Analytics__ dialog.
+    * ![image](https://user-images.githubusercontent.com/6097630/56354948-f6011700-61cc-11e9-8fad-38f1fd8c1bf9.png)
+    * The __PT Project URL__ field is where you specify the URL of the Pivotal Tracker project.
+    * The __From__ and __To__ fields are date fields. Only stories/tickets touched within the period marked by those dates will be considered.
+    * The __Analytics Type__ field gives you the opportunity to specify how you want the data to be presented. The available types are discussed below.
+* On submitting the dialog a link is generated and sent to you on Slack.
+    * ![image](https://user-images.githubusercontent.com/6097630/56355299-dfa78b00-61cd-11e9-96e0-83eab0332576.png)
+    * Click on the link to view the info on a browser.
+
+### Users and the skills they have touched
