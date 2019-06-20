@@ -22,6 +22,10 @@ This view lists out users and, for each user, the skills they have touched.
 
 Note: To identify the skills attached to a story on a Pivotal Tracker board, the app checks for labels that start with `skill:`
 
+![image](https://user-images.githubusercontent.com/6097630/59844831-bdf48c80-9353-11e9-8a1d-42ea0b744e92.png)
+
+In the above image, the only label that will be considered as a skill is `skill: setting up react with webpack`.
+
 ### Skills and the users who touched them
 This view lists out skills and, for each skill, the users who touched them.
 
